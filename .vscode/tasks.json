@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "setup",
+      "type": "shell",
+      "command": "echo 'demo: this task would run as soon as you open the folder'",
+      "runOptions": { "runOn": "folderOpen" }
+    }
+  ]
+}
